@@ -23,3 +23,7 @@ Las listas y otras colecciones en Python pueden contener objetos de diferentes t
 
 ![image](https://github.com/user-attachments/assets/562edb1b-3080-469e-92e0-6e4fb182a372)
 
+**Bibliografia**
+https://www.w3schools.com/python/python_inheritance.asp
+https://realpython.com/lessons/inheritance-in-python/
+https://apuntes.de/python/herencia-y-polimorfismo-en-python-amplia-la-flexibilidad-de-tus-clases/#gsc.tab=0
