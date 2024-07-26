@@ -5,8 +5,11 @@ La herencia en Python es un mecanismo que permite crear nuevas clases (subclases
 
 Beneficios clave de la herencia:
 Reutilización de código: Evita repetir código al permitir que las subclases hereden atributos y métodos de la superclase.
+
 Organización del código: Facilita la creación de jerarquías de clases que reflejan las relaciones entre objetos del mundo real.
+
 Extensibilidad: Permite agregar nuevas funcionalidades a las clases existentes sin modificar el código original.
+
 Conceptos clave:
 Método __init__()
 El método especial __init__() se utiliza para inicializar los atributos de un objeto. En las subclases, se puede llamar al método __init__() de la superclase utilizando super().__init__() para inicializar los atributos heredados.
